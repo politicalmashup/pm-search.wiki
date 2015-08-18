@@ -1,5 +1,4 @@
-
-##[Documentatie search.politicalmashup.nl](https://bitbucket.org/sander-m/uvawerk/wiki/Documentation%20search.politicalmashup.nl)
+##[Documentatie search.politicalmashup.nl](https://bitbucket.org/ilps/wiki/Documentation%20search.politicalmashup.nl)
 
 
 ## DiliPaD UvA Januari Sander
