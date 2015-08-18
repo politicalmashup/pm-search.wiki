@@ -1,8 +1,8 @@
 ### Setting up the index
-[Setting up the index](https://bitbucket.org/sander-m/politicalmashupsearch/wiki/Documentation%20for%20setting%20up%20Elasticsearch%20index)
+[Setting up the index](https://bitbucket.org/ilps/politicalmashupsearch/wiki/Documentation%20for%20setting%20up%20Elasticsearch%20index)
 
 ### To index XML proceedings files
-[XML-to-Elasticsearch indexer](https://bitbucket.org/sander-m/politicalmashupsearch/wiki/Documentation%20XML-to-Elasticsearch%20indexer)
+[XML-to-Elasticsearch indexer](https://bitbucket.org/ilps/politicalmashupsearch/wiki/Documentation%20XML-to-Elasticsearch%20indexer)
 
 ### Elasticsearch index
 The collection consists of:  
@@ -24,7 +24,7 @@ for CA parties: **ca.p**
 for CA members: **ca.m**
 
 We have 4 separate Elasticsearch types for Proceedings: **topic, scene, stage_direction, speech**  
-[Exact index mappings can be found here](https://bitbucket.org/sander-m/politicalmashupsearch/wiki/ES%20mappings%20proceedings)
+[Exact index mappings can be found here](https://bitbucket.org/ilps/politicalmashupsearch/wiki/ES%20mappings%20proceedings)
 ---
 Elasticsearch queries are defined using DSL JSON queries.  
 Communication  with Elasticsearch works with a REST API.
