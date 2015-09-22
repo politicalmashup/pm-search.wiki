@@ -56,8 +56,6 @@ didldidldidl
 
 /scratch/applications/resolver.politicalmashup.nl-5/exist/stop_jetty.sh
 
-### Oxygen installeren ###
-
 ### Welke versie van de eXist resolver kan ik gebruiken? ###
 
 resolver.politicalmashup.nl-5
