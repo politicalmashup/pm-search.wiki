@@ -12,7 +12,7 @@ python manage_indices.py create uk
 
 4. Hoe zet ik een *.xml in het juiste formaat om naar een index? 
 cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/indexer/
-# Voor de members
+Voor de members
 python pmindexer.py uk m ~/data/uk-members/
 
 5. De preparser voor UK heeft Kaspar.
@@ -26,8 +26,8 @@ exit
 8. Hoe kan ik zien of de indexer nog bezig is?
 cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/mapping/bashscripts
 ./check_indices
-# Als je dit een aantal keer doet zie je bij de index waar je mee bezig bent het
-# docs.count hoger worden.
+Als je dit een aantal keer doet zie je bij de index waar je mee bezig bent het
+docs.count hoger worden.
 
 9. Welk wachtwoord heb ik nodig voor de eXist resolver?
 didldidldidl
@@ -53,7 +53,7 @@ Members
 Party
 
 17. Ik wil een bestand van cs.toronto.edu op mashup2.science.uva.nl krijgen, hoe doe ik dat?
-#log eerst in op de mashup2 server, en dan op de toronto server en gebruik scp:
+log eerst in op de mashup2 server, en dan op de toronto server en gebruik scp:
 scp <id>@cs.toronto.edu:path/naar/bestand.extensie .
 
 18. Hoe kill ik de elastic search server?
