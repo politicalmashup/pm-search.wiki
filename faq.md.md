@@ -91,3 +91,6 @@ kill <pid>
 ### Hoe start ik de elastic search server op? ###
 
 nohup elasticsearch-1.7.1/bin/./elasticsearch -d
+
+### Waar kan ik de dilipad bestanden vinden op de Canadese server? ###
+/w/175/dilipad
