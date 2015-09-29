@@ -94,3 +94,9 @@ nohup elasticsearch-1.7.1/bin/./elasticsearch -d
 
 ### Waar kan ik de dilipad bestanden vinden op de Canadese server? ###
 /w/175/dilipad
+
+### Hoe maak ik een virtual environment aan voor Python? ###
+
+// Maakt nieuwe virtualenv aan en installeert packages uit requirements.txt
+pip freeze > requirements.txt
+pip install -r requirements.txt
