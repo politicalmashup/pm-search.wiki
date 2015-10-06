@@ -102,6 +102,6 @@ pip freeze > requirements.txt
 pip install -r requirements.txt
 
 ### Hoe bekijk ik de eXist resolver in de browser?
-http://mashup2.science.uva.nl:8004/exist/webdav/db/
-gebruikersnaam: admin
-wachtwoord: didldidldidl
+* http://mashup2.science.uva.nl:8004/exist/webdav/db/
+* gebruikersnaam: admin
+* wachtwoord: didldidldidl
