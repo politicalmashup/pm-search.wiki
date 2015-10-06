@@ -16,7 +16,7 @@ python manage_indices.py delete uk.m
 
 python manage_indices.py create uk
 
-### Hoe zet ik een *.xml in het juiste formaat om naar een index? ### 
+### Hoe zet ik een *.xml in het juiste formaat om naar een index? ###
 
 cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/indexer/
 
