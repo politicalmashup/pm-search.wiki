@@ -1,5 +1,8 @@
-### Algemene documentatie exist (oud)
+### Resolver documentation (old)
 http://mashup2.science.uva.nl:8004/exist/apps/documentation
+
+### Exist XML -> HTML rendering
+Mashup2: /scratch/applications/resolver.politicalmashup.nl-5/app_src/pm-resolver
 
 ### Hoe gebruik ik de python environment? ###
 
