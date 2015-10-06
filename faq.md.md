@@ -1,5 +1,5 @@
 ### Algemene documentatie exist (oud)
-http://mashup2.science.uva.nl:8004/exist/apps/documentation/#transformation-xslt 
+http://mashup2.science.uva.nl:8004/exist/apps/documentation
 
 ### Hoe gebruik ik de python environment? ###
 
