@@ -1,3 +1,6 @@
+### Algemene documentatie exist (oud)
+http://mashup2.science.uva.nl:8004/exist/apps/documentation/#transformation-xslt 
+
 ### Hoe gebruik ik de python environment? ###
 
 source ~/pythonenv/python2/bin/activate
