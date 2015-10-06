@@ -103,5 +103,6 @@ pip install -r requirements.txt
 
 ### Hoe bekijk ik de eXist resolver in de browser?
 * http://mashup2.science.uva.nl:8004/exist/webdav/db/
+* of: http://mashup2.science.uva.nl:8004/exist/apps/dashboard/index.html
 * gebruikersnaam: admin
 * wachtwoord: didldidldidl
