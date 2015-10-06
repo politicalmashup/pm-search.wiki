@@ -109,3 +109,6 @@ pip install -r requirements.txt
 * of: http://mashup2.science.uva.nl:8004/exist/apps/dashboard/index.html
 * gebruikersnaam: admin
 * wachtwoord: didldidldidl
+
+### Hoe pas ik de virtual hosts aan? ###
+* vim /etc/httpd/conf/httpd.conf
