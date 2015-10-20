@@ -8,6 +8,10 @@ Mashup2: /scratch/applications/resolver.politicalmashup.nl-5/app_src/pm-resolver
 
 source ~/pythonenv/python2/bin/activate
 
+### Hoe valideer ik een xml? ###
+cd jing-20091111/bin
+jar jing.jar -t -c /scratch/applications/schema.politicalmashup.nl/proceedingsX.rnc /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/ca/proc/ca.proc.d.1963-06-*.xml
+
 ### Hoe verwijder ik een index? ###
 
 cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/mapping/
