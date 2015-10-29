@@ -1,6 +1,20 @@
 ### Resolver documentation (old)
 http://mashup2.science.uva.nl:8004/exist/apps/documentation
 
+### Hoe voeg ik iets toe aan de eXistDb? ###
+1. Zet eerst de bestanden in /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/eu/proc
+2. Wissel naar ilps_bg
+3. cd naar exist_scripts in de root van de git repository
+4. python add eu proc
+Deze pakt nu direct uit het /zfs/... directory de data en voegt ze toe aan eXist.
+
+### Hoe verwijder ik iets uit de eXistDb? ###
+cd naar exist_scripts in de root van de git repository
+
+python delete eu proc
+
+Dit duurt ongeveer 30 minuten voor grote indexes (nl).
+
 ### Exist XML -> HTML rendering
 Mashup2: /scratch/applications/resolver.politicalmashup.nl-5/app_src/pm-resolver
 
