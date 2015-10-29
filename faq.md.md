@@ -5,8 +5,8 @@ http://mashup2.science.uva.nl:8004/exist/apps/documentation
 1. Zet eerst de bestanden in /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/eu/proc
 2. Wissel naar ilps_bg
 3. cd naar exist_scripts in de root van de git repository
-4. python add eu proc
-Deze pakt nu direct uit het /zfs/... directory de data en voegt ze toe aan eXist.
+4. **python add eu proc**
+(Deze pakt nu direct uit het /zfs/... directory de data en voegt ze toe aan eXist.)
 
 ### Hoe verwijder ik iets uit de eXistDb? ###
 cd naar exist_scripts in de root van de git repository
