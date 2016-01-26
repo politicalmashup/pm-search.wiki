@@ -67,6 +67,10 @@ cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/mapping/bashscripts
 
 ./check_indices
 
+Of Online:
+
+http://mashup2.science.uva.nl:9040/_plugin/head/
+
 Als je dit een aantal keer doet zie je bij de index waar je mee bezig bent het docs.count hoger worden.
 
 ### Welk wachtwoord heb ik nodig voor de eXist resolver? ###
