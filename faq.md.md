@@ -42,6 +42,10 @@ cd jing-20091111/bin
 
 jar jing.jar -t -c /scratch/applications/schema.politicalmashup.nl/proceedingsX.rnc /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/ca/proc/ca.proc.d.1963-06-*.xml
 
+Hier staat een script om te valideren met het schematron schema:
+
+bitbucket/politicalmashupsearch/data_valideer/validate.sh
+
 ### Hoe verwijder ik een index? ###
 
 cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/mapping/
