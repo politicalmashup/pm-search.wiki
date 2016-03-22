@@ -68,9 +68,13 @@ Voor de members
 
 python pmindexer.py uk m ~/data/uk-members/
 
-### Waar kan ik de prepareser voor de UK data vinden? ###
+### Waar kan ik de prepareser voor de UK/CA data vinden? ###
 
-De preparser voor UK heeft Kaspar, dus die staat ergens in Toronto.
+De preparser voor UK/CA heeft Kaspar, dus die staat ergens in Toronto.
+
+### Waar kan ik de transformers vinden voor de overige data? ###
+Op de volgende git repository:
+git@bitbucket.org:ilps/pm-transformer.git
 
 ### Hoe wissel ik naar ilps_bg gebruiker? ###
 
