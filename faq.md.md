@@ -104,9 +104,14 @@ didldidldidl
 
 /scratch/applications/resolver.politicalmashup.nl-5/exist/start_jetty.sh
 
+## Recovery modus
+Let op: als de eXist db niet goed is afgesloten moet je eerst de .l*ck files verwijderen en dan pas start_jetty aanroepen. De server kan dan in recovery modus starten (je ziet een laadbalkje) en dan kan het even duren voordat hij klaar is. Onderbreek dit proces niet, want dan duurt het alleen maar langer.
+
 ### Hoe stop ik de eXist resolver? ###
 
 /scratch/applications/resolver.politicalmashup.nl-5/exist/stop_jetty.sh
+
+Of door jps -m uit te voeren en het juiste process te killen (deze versie kan leiden tot problemen, zie het recovery stukje hierboven).
 
 ### Welke versie van de eXist resolver kan ik gebruiken? ###
 
