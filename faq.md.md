@@ -1,6 +1,21 @@
 ### Resolver documentation (old)
 http://mashup2.science.uva.nl:8004/exist/apps/documentation
 
+### Hoe draai ik de elasticSearch lokaal?
+1. Download en installeer elasticsearch-1.7.1 (let op dat het niet nieuwe mag zijn dan 2.0, omdat die versie niet compatible is met onze code en opzet op de server).
+2. Zet het aan op poort 9040.
+3. Download een sample data van mashup2.science.uva.nl waarmee je wilt testen.
+4. Clone deze git repository.
+5. Build de webserver (main.go)
+6. Draai de webserver
+7. Stel een virtualhost in voor de webserver, die kijkt naar poort 9025 (of 9026 als je in debug mode draait)
+8. Controlleer of de verbinding werkt in je browser.
+9. Voeg alle indices toe met het Python mapping script.
+10. Voeg je data toe met het Python indices script (dit kan even duren afhankelijk van de snelheid en RAM van je computer).
+11. Test of je een query kan doen in de search engine website.
+
+Mocht het nu nog niet werken dan kan je proberen je computer opnieuw op te starten en vervolgens ergens anders in deze FAQ een oplossing te vinden. Mogelijk staan er URL's voor de website gehardcode, dan moet je die aanpassen.
+
 ### Hoe voeg ik iets toe aan de eXistDb? ###
 1. Zet eerst de bestanden in /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/eu/proc
 2. Wissel naar ilps_bg
