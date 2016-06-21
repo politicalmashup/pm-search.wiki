@@ -19,7 +19,7 @@ Mocht het nu nog niet werken dan kan je proberen je computer opnieuw op te start
 ### Hoe gebruik ik de pm-transformer om bestanden naar xml om te zetten met de xslt?
 Via de commandline:
 
-java -jar /scratch/tools/bin/saxon9he.jar -t -s:be_ch_incomplet_20160621 -xsl:/scratch/applications/transformer.politicalmashup.nl/d/be/proc/cn/cn-proc.xsl -o:../output
+java -jar /scratch/tools/bin/saxon9he.jar -t -threads:24 -s:be_ch_incomplet_20160621 -xsl:/scratch/applications/transformer.politicalmashup.nl/d/be/proc/cn/cn-proc.xsl -o:../output
 
 Of voor een enkel bestand kan je Oxygen gebruiken (Maarten Marx heeft daar een licentie voor).
 
