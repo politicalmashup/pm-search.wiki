@@ -16,6 +16,13 @@ http://mashup2.science.uva.nl:8004/exist/apps/documentation
 
 Mocht het nu nog niet werken dan kan je proberen je computer opnieuw op te starten en vervolgens ergens anders in deze FAQ een oplossing te vinden. Mogelijk staan er URL's voor de website gehardcode, dan moet je die aanpassen.
 
+### Hoe gebruik ik de pm-transformer om bestanden naar xml om te zetten met de xslt?
+Via de commandline:
+
+java -jar /scratch/tools/bin/saxon9he.jar -t -s:be_ch_incomplet_20160621 -xsl:/scratch/applications/transformer.politicalmashup.nl/d/be/proc/cn/cn-proc.xsl -o:../output
+
+Of voor een enkel bestand kan je Oxygen gebruiken (Maarten Marx heeft daar een licentie voor).
+
 ### Hoe voeg ik iets toe aan de eXistDb? ###
 1. Zet eerst de bestanden in /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/eu/proc
 2. Wissel naar ilps_bg
