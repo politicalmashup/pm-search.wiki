@@ -161,9 +161,15 @@ Andersom werkt het niet door een firewall.
 
 ### Hoe maak ik een virtual environment aan voor Python? ###
 
-// Maakt nieuwe virtualenv aan en installeert packages uit requirements.txt
+
+```
+#!bash
+
+# Maakt nieuwe virtualenv aan en installeert packages uit requirements.txt
 pip freeze > requirements.txt
 pip install -r requirements.txt
+```
+
 
 ### Hoe bekijk ik de eXist resolver in de browser?
 * http://mashup2.science.uva.nl:8004/exist/webdav/db/
