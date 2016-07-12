@@ -15,6 +15,20 @@ Als ilps_bg:
 
 Zoek met netstat -tulpn het pid op van de server die draait op poort 9025 en kill die (kill <pid>).
 
+### Hoe start ik de webserver voor searchdev.politicalmashup.nl op? ###
+Als ilps_bg
+
+```
+#!bash
+
+
+nohup /scratch/applications/searchdev.politicalmashup.nl/politicalmashupsearch/pmsearch/site/goserver/bin/main -debug &
+```
+### Hoe stop ik de webserver voor searchdev.politicalmashup.nl? ###
+Als ilps_bg:
+
+Zoek met netstat -tulpn het pid op van de server die draait op poort 9026 en kill die (kill <pid>).
+
 ### Hoe start ik de elastic search server op? ###
 Als ilps_bg:
 
