@@ -180,6 +180,12 @@ Als ilps_bg:
 crontab -e
 
 En zet dan een call naar je script zoals:
+```
+#!bash
+
+
 
 @reboot /scratch/crontab/pmsearch
+
+```
 
