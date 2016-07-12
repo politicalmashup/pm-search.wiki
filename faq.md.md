@@ -65,9 +65,9 @@ Of door jps -m uit te voeren en het juiste process te killen (deze versie kan le
 (Deze pakt nu direct uit het /zfs/... directory de data en voegt ze toe aan eXist.)
 
 ### Hoe verwijder ik iets uit de eXistDb? ###
-cd naar exist_scripts in de root van de git repository
+cd naar exist_scripts in de root van de git repository,
 
-python delete eu proc
+python manage_exist.py delete eu proc
 
 Dit duurt ongeveer 30 minuten voor grote indexes (bijvoorbeeld nl).
 
