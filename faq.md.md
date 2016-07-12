@@ -1,6 +1,10 @@
 ### Resolver documentation (old)
 http://mashup2.science.uva.nl:8004/exist/apps/documentation
 
+### Hoe start ik de elastic search server op? ###
+
+nohup elasticsearch-1.7.1/bin/./elasticsearch -d
+
 ### Hoe kill ik de elastic search server? ###
 
 netstat -tulpn
@@ -8,10 +12,6 @@ netstat -tulpn
 Zoek naar de pid die gekoppeld is aan Java en op poort 9040 draait
 
 kill <pid>
-
-### Hoe start ik de elastic search server op? ###
-
-nohup elasticsearch-1.7.1/bin/./elasticsearch -d
 
 ### Hoe start ik de eXist resolver? ###
 /scratch/applications/resolver.politicalmashup.nl-5/exist/start_jetty.sh
