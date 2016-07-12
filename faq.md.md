@@ -52,6 +52,14 @@ python manage_indices.py delete uk.m
 
 python manage_indices.py create uk
 
+### Hoe indexeer ik een *.xml in het juiste formaat in de elasticsearch? ###
+
+cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/indexer/
+
+Voor de members
+
+python pmindexer.py uk m ~/data/uk-members/
+
 ### Hoe draai ik de toko lokaal?
 1. Download en installeer elasticsearch-1.7.1 (let op dat het niet nieuwe mag zijn dan 2.0, omdat die versie niet compatible is met onze code en opzet op de server).
 2. Zet het aan op poort 9040.
@@ -90,14 +98,6 @@ jar jing.jar -t -c /scratch/applications/schema.politicalmashup.nl/proceedingsX.
 Hier staat een script om te valideren met het schematron schema:
 
 bitbucket/politicalmashupsearch/data_valideer/validate.sh
-
-### Hoe zet ik een *.xml in het juiste formaat om naar een index? ###
-
-cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/indexer/
-
-Voor de members
-
-python pmindexer.py uk m ~/data/uk-members/
 
 ### Waar kan ik de prepareser voor de UK/CA data vinden? ###
 
