@@ -61,9 +61,9 @@ Of door jps -m uit te voeren en het juiste process te killen (deze versie kan le
 ### Hoe voeg ik iets toe aan de eXistDb? ###
 1. Zet eerst de bestanden in /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/ ...
 2. cd naar exist_scripts in de root van de git repository
-3. **python add eu proc**
+3. **python manage_exist.py add eu proc**
 (Deze pakt nu direct uit het /zfs/... directory de data en voegt ze toe aan eXist.)
-
+ 
 ### Hoe verwijder ik iets uit de eXistDb? ###
 cd naar exist_scripts in de root van de git repository,
 
