@@ -192,10 +192,13 @@ Andersom werkt het niet door een firewall.
 
 ```
 #!bash
-
+cd ~
 # Maakt nieuwe virtualenv aan en installeert packages uit requirements.txt
 pip freeze > requirements.txt
-pip install -r requirements.txt
+virtualenv pythonenv
+cd pythonenv 
+source bin/activate
+pip install -r ~/requirements.txt
 ```
 
 
