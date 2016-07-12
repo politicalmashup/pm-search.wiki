@@ -2,24 +2,29 @@
 http://mashup2.science.uva.nl:8004/exist/apps/documentation
 
 ### Hoe start ik de elastic search server op? ###
+Als ilps_bg:
 
-nohup elasticsearch-1.7.1/bin/./elasticsearch -d
+nohup /scratch/applications/elasticsearch-politicalmashup/bin/./elasticsearch -d
 
 ### Hoe kill ik de elastic search server? ###
+Als ilps_bg:
 
 netstat -tulpn
 
-Zoek naar de pid die gekoppeld is aan Java en op poort 9040 draait
+Zoek naar de pid die gekoppeld is aan Java en op poort 9040 draait.
 
 kill <pid>
 
 ### Hoe start ik de eXist resolver? ###
+Als ilps_bg:
+
 /scratch/applications/resolver.politicalmashup.nl-5/exist/start_jetty.sh
 
 ## Recovery modus
 Let op: als de eXist db niet goed is afgesloten moet je eerst de .l*ck files verwijderen en dan pas start_jetty aanroepen. De server kan dan in recovery modus starten (je ziet een laadbalkje) en dan kan het even duren voordat hij klaar is. Onderbreek dit proces niet, want dan duurt het alleen maar langer.
 
 ### Hoe stop ik de eXist resolver? ###
+Als ilps_bg:
 
 /scratch/applications/resolver.politicalmashup.nl-5/exist/stop_jetty.sh
 
@@ -168,3 +173,13 @@ pip install -r requirements.txt
 
 ### Hoe pas ik de virtual hosts aan? ###
 * vim /etc/httpd/conf/httpd.conf
+
+### Hoe voeg ik een script toe aan de crontab zodat het opstart wanneer de server opstart? ###
+Als ilps_bg:
+
+crontab -e
+
+En zet dan een call naar je script zoals:
+
+@reboot /scratch/crontab/pmsearch
+
