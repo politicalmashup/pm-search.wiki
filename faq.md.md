@@ -1,6 +1,20 @@
 ### Resolver documentation (old)
 http://mashup2.science.uva.nl:8004/exist/apps/documentation
 
+### Hoe start ik de webserver voor search.politicalmashup.nl op? ###
+Als ilps_bg
+
+```
+#!bash
+
+
+nohup /scratch/applications/search.politicalmashup.nl/politicalmashupsearch/pmsearch/site/goserver/bin/main &
+```
+### Hoe stop ik de webserver voor search.politicalmashup.nl? ###
+Als ilps_bg:
+
+Zoek met netstat -tulpn het pid op van de server die draait op poort 9025 en kill die (kill <pid>).
+
 ### Hoe start ik de elastic search server op? ###
 Als ilps_bg:
 
