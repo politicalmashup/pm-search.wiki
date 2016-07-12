@@ -38,7 +38,7 @@ python delete eu proc
 
 Dit duurt ongeveer 30 minuten voor grote indexes (bijvoorbeeld nl).
 
-### Hoe verwijder ik een index? ###
+### Hoe verwijder ik een index voor elasticsearch? ###
 
 cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/mapping/
 
@@ -48,7 +48,7 @@ python manage_indices.py delete uk.p
 
 python manage_indices.py delete uk.m
 
-### Hoe maak ik een index aan? ###
+### Hoe maak ik een index aan voor elasticsearch? ###
 
 python manage_indices.py create uk
 
