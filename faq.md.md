@@ -1,7 +1,58 @@
 ### Resolver documentation (old)
 http://mashup2.science.uva.nl:8004/exist/apps/documentation
 
-### Hoe draai ik de elasticSearch lokaal?
+### Hoe kill ik de elastic search server? ###
+
+netstat -tulpn
+
+Zoek naar de pid die gekoppeld is aan Java en op poort 9040 draait
+
+kill <pid>
+
+### Hoe start ik de elastic search server op? ###
+
+nohup elasticsearch-1.7.1/bin/./elasticsearch -d
+
+### Hoe start ik de eXist resolver? ###
+/scratch/applications/resolver.politicalmashup.nl-5/exist/start_jetty.sh
+
+## Recovery modus
+Let op: als de eXist db niet goed is afgesloten moet je eerst de .l*ck files verwijderen en dan pas start_jetty aanroepen. De server kan dan in recovery modus starten (je ziet een laadbalkje) en dan kan het even duren voordat hij klaar is. Onderbreek dit proces niet, want dan duurt het alleen maar langer.
+
+### Hoe stop ik de eXist resolver? ###
+
+/scratch/applications/resolver.politicalmashup.nl-5/exist/stop_jetty.sh
+
+Of door jps -m uit te voeren en het juiste process te killen (deze versie kan leiden tot problemen, zie het recovery stukje hierboven).
+
+### Hoe voeg ik iets toe aan de eXistDb? ###
+1. Zet eerst de bestanden in /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/ ...
+2. cd naar exist_scripts in de root van de git repository
+3. **python add eu proc**
+(Deze pakt nu direct uit het /zfs/... directory de data en voegt ze toe aan eXist.)
+
+### Hoe verwijder ik iets uit de eXistDb? ###
+cd naar exist_scripts in de root van de git repository
+
+python delete eu proc
+
+Dit duurt ongeveer 30 minuten voor grote indexes (bijvoorbeeld nl).
+
+### Hoe verwijder ik een index? ###
+
+cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/mapping/
+
+python manage_indices.py delete uk.proc 
+
+python manage_indices.py delete uk.p 
+
+python manage_indices.py delete uk.m
+
+### Hoe maak ik een index aan? ###
+
+python manage_indices.py create uk
+
+### Hoe draai ik de toko lokaal?
 1. Download en installeer elasticsearch-1.7.1 (let op dat het niet nieuwe mag zijn dan 2.0, omdat die versie niet compatible is met onze code en opzet op de server).
 2. Zet het aan op poort 9040.
 3. Download een sample data van mashup2.science.uva.nl waarmee je wilt testen.
@@ -17,25 +68,12 @@ http://mashup2.science.uva.nl:8004/exist/apps/documentation
 Mocht het nu nog niet werken dan kan je proberen je computer opnieuw op te starten en vervolgens ergens anders in deze FAQ een oplossing te vinden. Mogelijk staan er URL's voor de website gehardcode, dan moet je die aanpassen.
 
 ### Hoe gebruik ik de pm-transformer om bestanden naar xml om te zetten met de xslt?
-Via de commandline:
+Via de commandline op mashup2:
 
 java -jar /scratch/tools/bin/saxon9he.jar -t -threads:24 -s:be_ch_incomplet_20160621 -xsl:/scratch/applications/transformer.politicalmashup.nl/d/be/proc/cn/cn-proc.xsl -o:../output
 
 Of voor een enkel bestand kan je Oxygen gebruiken (Maarten Marx heeft daar een licentie voor).
 
-### Hoe voeg ik iets toe aan de eXistDb? ###
-1. Zet eerst de bestanden in /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/eu/proc
-2. Wissel naar ilps_bg
-3. cd naar exist_scripts in de root van de git repository
-4. **python add eu proc**
-(Deze pakt nu direct uit het /zfs/... directory de data en voegt ze toe aan eXist.)
-
-### Hoe verwijder ik iets uit de eXistDb? ###
-cd naar exist_scripts in de root van de git repository
-
-python delete eu proc
-
-Dit duurt ongeveer 30 minuten voor grote indexes (nl).
 
 ### Exist XML -> HTML rendering
 Mashup2: /scratch/applications/resolver.politicalmashup.nl-5/app_src/pm-resolver
@@ -52,20 +90,6 @@ jar jing.jar -t -c /scratch/applications/schema.politicalmashup.nl/proceedingsX.
 Hier staat een script om te valideren met het schematron schema:
 
 bitbucket/politicalmashupsearch/data_valideer/validate.sh
-
-### Hoe verwijder ik een index? ###
-
-cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/mapping/
-
-python manage_indices.py delete uk.proc 
-
-python manage_indices.py delete uk.p 
-
-python manage_indices.py delete uk.m
-
-### Hoe maak ik een index aan? ###
-
-python manage_indices.py create uk
 
 ### Hoe zet ik een *.xml in het juiste formaat om naar een index? ###
 
@@ -87,9 +111,9 @@ git@bitbucket.org:ilps/pm-transformer.git
 
 sudo su ilps_bg
 
-### Hoe wissel ik weer terug naar mijn eigen account. ###
+### Hoe wissel ik weer terug naar mijn eigen account als ik ilps_bg ben. ###
 
-exit
+exit (of ctrl+d)
 
 ### Hoe kan ik zien of de indexer nog bezig is? ###
 
@@ -97,28 +121,11 @@ cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/mapping/bashscripts
 
 ./check_indices
 
-Of Online:
-
-http://mashup2.science.uva.nl:9040/_plugin/head/
-
 Als je dit een aantal keer doet zie je bij de index waar je mee bezig bent het docs.count hoger worden.
 
 ### Welk wachtwoord heb ik nodig voor de eXist resolver? ###
 
 didldidldidl
-
-### Hoe start ik de eXist resolver? ###
-
-/scratch/applications/resolver.politicalmashup.nl-5/exist/start_jetty.sh
-
-## Recovery modus
-Let op: als de eXist db niet goed is afgesloten moet je eerst de .l*ck files verwijderen en dan pas start_jetty aanroepen. De server kan dan in recovery modus starten (je ziet een laadbalkje) en dan kan het even duren voordat hij klaar is. Onderbreek dit proces niet, want dan duurt het alleen maar langer.
-
-### Hoe stop ik de eXist resolver? ###
-
-/scratch/applications/resolver.politicalmashup.nl-5/exist/stop_jetty.sh
-
-Of door jps -m uit te voeren en het juiste process te killen (deze versie kan leiden tot problemen, zie het recovery stukje hierboven).
 
 ### Welke versie van de eXist resolver kan ik gebruiken? ###
 
@@ -143,18 +150,6 @@ log eerst in op de mashup2 server, en dan op de toronto server en gebruik scp:
 scp <id>@cs.toronto.edu:path/naar/bestand.extensie .
 
 Andersom werkt het niet door een firewall.
-
-### Hoe kill ik de elastic search server? ###
-
-netstat -tulpn
-
-Zoek naar de pid die gekoppeld is aan Java en op poort 9040 draait
-
-kill <pid>
-
-### Hoe start ik de elastic search server op? ###
-
-nohup elasticsearch-1.7.1/bin/./elasticsearch -d
 
 ### Waar kan ik de dilipad bestanden vinden op de Canadese server? ###
 /w/175/dilipad
