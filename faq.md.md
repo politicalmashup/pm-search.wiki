@@ -73,7 +73,7 @@ Dit duurt ongeveer 30 minuten voor grote indexes (bijvoorbeeld nl).
 
 ### Hoe verwijder ik een index voor elasticsearch? ###
 
-cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/mapping/
+cd ~/bitbucket/politicalmashupsearch/pmsearch/index/mapping/
 
 python manage_indices.py delete uk.proc 
 
@@ -87,7 +87,7 @@ python manage_indices.py create uk
 
 ### Hoe indexeer ik een *.xml in het juiste formaat in de elasticsearch? ###
 
-cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/indexer/
+cd ~/bitbucket/politicalmashupsearch/pmsearch/index/indexer/
 
 Voor de members
 
@@ -150,7 +150,7 @@ exit (of ctrl+d)
 
 ### Hoe kan ik zien of de indexer nog bezig is? ###
 
-cd ~/bitbucket/politicalmashupsearch/es/pmsearch/index/mapping/bashscripts
+cd ~/bitbucket/politicalmashupsearch/pmsearch/index/mapping/bashscripts
 
 ./check_indices
 
