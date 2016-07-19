@@ -136,7 +136,7 @@ bitbucket/politicalmashupsearch/data_valideer/validate.sh
 
 De preparser voor UK/CA heeft Kaspar, dus die staat ergens in Toronto.
 
-### Waar kan ik de transformers vinden voor de overige data? ###
+### Waar kan ik de transformer vinden? ###
 Op de volgende git repository:
 git@bitbucket.org:ilps/pm-transformer.git
 
