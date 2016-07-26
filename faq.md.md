@@ -59,7 +59,8 @@ Als ilps_bg:
 Of door jps -m uit te voeren en het juiste process te killen (deze versie kan leiden tot problemen, zie het recovery stukje hierboven).
 
 ### Hoe voeg ik iets toe aan de eXistDb? ###
-1. Zet eerst de bestanden in /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/ ...
+
+1. Zet eerst de bestanden in /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/ ... Let op: deze map hoort een exacte spiegeling te zijn van de bestanden in de resolver.
 2. cd naar exist_scripts in de root van de git repository
 3. **python manage_exist.py add eu proc**
 (Deze pakt nu direct uit het /zfs/... directory de data en voegt ze toe aan eXist.)
