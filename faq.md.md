@@ -159,7 +159,7 @@ Als je dit een aantal keer doet zie je bij de index waar je mee bezig bent het d
 
 ### Welk wachtwoord heb ik nodig voor de eXist resolver? ###
 
-didldidldidl
+**Vraag maarten marx**
 
 ### Welke versie van de eXist resolver kan ik gebruiken? ###
 
@@ -207,7 +207,7 @@ pip install -r ~/requirements.txt
 * http://mashup2.science.uva.nl:8004/exist/webdav/db/
 * of: http://mashup2.science.uva.nl:8004/exist/apps/dashboard/index.html
 * gebruikersnaam: admin
-* wachtwoord: didldidldidl
+* wachtwoord: **Vraag maarten marx**
 
 ### Hoe pas ik de virtual hosts aan? ###
 * vim /etc/httpd/conf/httpd.conf
