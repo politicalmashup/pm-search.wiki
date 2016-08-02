@@ -58,12 +58,31 @@ Als ilps_bg:
 
 Of door jps -m uit te voeren en het juiste process te killen (deze versie kan leiden tot problemen, zie het recovery stukje hierboven).
 
+### Hoe voeg ik data toe aan zowel Elasticsearch als aan resolver?
+
+1. We gaan ervan uit dat er in `~/../mmarx3/effe` een boel NL politicalmashup files staan
+2. `sudo su ilps_bg`
+1. Zet de Python virtual environment aan: `source /scratch/tools/pythonenv/bin/activate`
+1. voeg data toe aan Elasticsearch:
+   * `cd /scratch/applications/search.politicalmashup.nl/politicalmashupsearch/pmsearch/indexer/`
+   * `python pmindexer.py nl proc ~/../mmarx3/effe`
+2. Copieer data naar data.politcalmahsup.nl
+   * `cp ~/../mmarx3/effe/* /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/nl/proc/ob/`
+3. Update Exist resolver (gooi eerst alles weg, en voeg het daarna toe)
+   * `cd /scratch/applications/search.politicalmashup.nl/politicalmashupsearch/exist_scripts`
+   * `nohup python manage_exist.py delete nl proc &`
+   * verifieer dat alles is verwijderd voordat je gaat toevoegen (bijvoorbeeld met Oxygen of in exists db dashboard)
+   * wacht met add tot vorige commando klaar is
+   * `nohup python manage_exist.py add nl proc &`
+ 
 ### Hoe voeg ik iets toe aan de eXistDb? ###
 
 1. Zet eerst de bestanden in /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/ ... Let op: deze map hoort een exacte spiegeling te zijn van de bestanden in de resolver.
 2. cd naar exist_scripts in de root van de git repository
 3. **python manage_exist.py add eu proc**
 (Deze pakt nu direct uit het /zfs/... directory de data en voegt ze toe aan eXist.)
+
+
  
 ### Hoe verwijder ik iets uit de eXistDb? ###
 cd naar exist_scripts in de root van de git repository,
