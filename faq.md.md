@@ -64,8 +64,8 @@ Of door jps -m uit te voeren en het juiste process te killen (deze versie kan le
 2. `sudo su ilps_bg`
 1. Zet de Python virtual environment aan: `source /scratch/tools/pythonenv/bin/activate`
 1. voeg data toe aan Elasticsearch:
-   * `cd /scratch/applications/search.politicalmashup.nl/politicalmashupsearch/pmsearch/indexer/`
-   * `python pmindexer.py nl proc ~/../mmarx3/effe`
+    * `cd /scratch/applications/search.politicalmashup.nl/politicalmashupsearch/pmsearch/indexer/`
+    * `python pmindexer.py nl proc ~/../mmarx3/effe`
 2. Copieer data naar data.politcalmahsup.nl
    * `cp ~/../mmarx3/effe/* /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/nl/proc/ob/`
 3. Update Exist resolver (gooi eerst alles weg, en voeg het daarna toe)
