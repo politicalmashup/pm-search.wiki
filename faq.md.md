@@ -67,13 +67,13 @@ Of door jps -m uit te voeren en het juiste process te killen (deze versie kan le
     * `cd /scratch/applications/search.politicalmashup.nl/politicalmashupsearch/pmsearch/indexer/`
     * `python pmindexer.py nl proc ~/../mmarx3/effe`
 2. Copieer data naar data.politcalmahsup.nl
-   * `cp ~/../mmarx3/effe/* /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/nl/proc/ob/`
+    * `cp ~/../mmarx3/effe/* /zfs/ilps-plexest/politicalmashup/data.politicalmashup.nl/permanent/uncompressed/d/nl/proc/ob/`
 3. Update Exist resolver (gooi eerst alles weg, en voeg het daarna toe)
-   * `cd /scratch/applications/search.politicalmashup.nl/politicalmashupsearch/exist_scripts`
-   * `nohup python manage_exist.py delete nl proc &`
-   * verifieer dat alles is verwijderd voordat je gaat toevoegen (bijvoorbeeld met Oxygen of in exists db dashboard)
-   * wacht met add tot vorige commando klaar is
-   * `nohup python manage_exist.py add nl proc &`
+    * `cd /scratch/applications/search.politicalmashup.nl/politicalmashupsearch/exist_scripts`
+    * `nohup python manage_exist.py delete nl proc &`
+    * verifieer dat alles is verwijderd voordat je gaat toevoegen (bijvoorbeeld met Oxygen of in exists db dashboard)
+    * wacht met add tot vorige commando klaar is
+    * `nohup python manage_exist.py add nl proc &`
  
 ### Hoe voeg ik iets toe aan de eXistDb? ###
 
