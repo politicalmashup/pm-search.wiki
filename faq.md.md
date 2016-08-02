@@ -144,11 +144,14 @@ git@bitbucket.org:ilps/pm-transformer.git
 ### Hoe pull ik de nieuwste versie van een applicatie in /scratch/applications? ###
 
 Op mashup2
+
+```
 sudo su ilps_bg
 /scratch/tools/git/./pull.sh transformer # voor transformer.politicalmashup.nl
 /scratch/tools/git/./pull.sh pmsearch # voor search.politicalmashup.nl
 /scratch/tools/git/./pull.sh pmsearchdev # voor searchdev.politicalmashup.nl
 
+```
 
 ### Hoe wissel ik naar ilps_bg gebruiker? ###
 
