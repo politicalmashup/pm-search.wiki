@@ -60,7 +60,8 @@ Of door jps -m uit te voeren en het juiste process te killen (deze versie kan le
 
 ### Hoe voeg ik data toe aan zowel Elasticsearch als aan resolver?
 
-1. We gaan ervan uit dat er in `~/../mmarx3/effe` een boel NL politicalmashup files staan
+1. ssh naar mashup2
+1. We gaan er in dit voorbeeld van uit dat er in `~/../mmarx3/effe` een boel NL politicalmashup proceedings files staan
 2. `sudo su ilps_bg`
 1. Zet de Python virtual environment aan: `source /scratch/tools/pythonenv/bin/activate`
 1. voeg data toe aan Elasticsearch:
