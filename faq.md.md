@@ -43,6 +43,13 @@ Zoek naar de pid die gekoppeld is aan Java en op poort 9040 draait.
 
 kill <pid>
 
+### logging op elasticsearch server
+
+$ cd /scratch/applications/search.politicalmashup.nl/politicalmashupsearch/pmsearch/indexer
+$ en draai dan disable_log of enable_log.sh
+
+Op 2017-06-30 staan daar de proc indexen voor alle landen in. Dus NIET de indexen voor partij en spreker
+
 ### Hoe start ik de eXist resolver? ###
 Als ilps_bg:
 
@@ -259,4 +266,3 @@ En zet dan een call naar je script zoals:
 @reboot /scratch/crontab/pmsearch
 
 ```
-
