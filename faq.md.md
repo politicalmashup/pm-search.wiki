@@ -49,7 +49,7 @@ $ cd /scratch/applications/search.politicalmashup.nl/politicalmashupsearch/pmsea
 $ en draai dan disable_log of enable_log.sh
 
 Op 2017-06-30 staan daar de proc indexen voor alle landen in. Dus NIET de indexen voor partij en spreker
-
+De logs zelf staan op /scratch/applications/elasticsearch-politicalmashup/logs in file elasticsearch_index_search_slowlog.log
 ### Hoe start ik de eXist resolver? ###
 Als ilps_bg:
 
